@@ -1,0 +1,26 @@
+{
+  "setup": "CPU i5-10300H, 1 thread, batch 1, median of 300 runs",
+  "params": 93378,
+  "ms": {
+    "log_mel_features": 0.523,
+    "pytorch_fp32": 4.257,
+    "onnx_fp32": 1.059,
+    "onnx_int8": 0.986
+  },
+  "size_kb": {
+    "pytorch_fp32": 374,
+    "onnx_fp32": 367,
+    "onnx_int8": 110
+  },
+  "test_auc": {
+    "onnx_fp32": 0.832,
+    "onnx_int8": 0.8099
+  },
+  "test_acc": {
+    "onnx_fp32": 0.7586,
+    "onnx_int8": 0.7079
+  },
+  "max_logit_diff_pytorch_vs_onnx": 2.86102294921875e-06,
+  "decisions_per_sec_per_core_fp32": 632,
+  "decisions_per_sec_per_core_int8": 663
+}

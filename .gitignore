@@ -1,0 +1,4 @@
+data/
+models/*.onnx
+models/smartturn/
+__pycache__/

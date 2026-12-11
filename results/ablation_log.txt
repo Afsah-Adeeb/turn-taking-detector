@@ -1,0 +1,10 @@
+{'window_s': 0.5, 'frames': 48, 'val_auc': 0.8259, 'test_auc': 0.7941, 'test_acc': 0.6987}
+{'window_s': 1.0, 'frames': 98, 'val_auc': 0.828, 'test_auc': 0.8295, 'test_acc': 0.7605}
+{'window_s': 2.0, 'frames': 198, 'val_auc': 0.7806, 'test_auc': 0.7571, 'test_acc': 0.6939}
+{'window_s': 4.0, 'frames': 398, 'val_auc': 0.7239, 'test_auc': 0.7053, 'test_acc': 0.6584}
+
+real	28m32.551s
+user	0m0.827s
+sys	0m2.234s
+
+[exited with code 0]

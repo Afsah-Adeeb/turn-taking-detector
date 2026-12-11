@@ -1,0 +1,31 @@
+{
+  "same_cut_as_ours": {
+    "all": {
+      "n": 3153,
+      "accuracy": 0.8998,
+      "roc_auc": 0.9666
+    },
+    "human voices": {
+      "n": 578,
+      "accuracy": 0.9031,
+      "roc_auc": 0.9719
+    }
+  },
+  "full_clip_pipecat_way": {
+    "all": {
+      "n": 3153,
+      "accuracy": 0.915,
+      "roc_auc": 0.9714
+    },
+    "human voices": {
+      "n": 578,
+      "accuracy": 0.9239,
+      "roc_auc": 0.9771
+    }
+  },
+  "ms_1_thread_median": {
+    "whisper_features": 2.76,
+    "model_int8": 98.43
+  },
+  "size_kb": 8476
+}

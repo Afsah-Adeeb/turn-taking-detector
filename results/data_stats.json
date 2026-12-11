@@ -1,0 +1,51 @@
+{
+  "clips": {
+    "train": {
+      "done": 4350,
+      "still": 4466
+    },
+    "val": {
+      "done": 522,
+      "still": 457
+    },
+    "test": {
+      "done": 1589,
+      "still": 1564
+    }
+  },
+  "skipped_no_speech_or_not_16k": 0,
+  "languages": {
+    "eng": 3150,
+    "spa": 742,
+    "por": 629,
+    "rus": 622,
+    "hin": 607,
+    "nld": 589,
+    "deu": 572,
+    "fra": 553,
+    "ben": 408,
+    "zho": 396,
+    "nor": 393,
+    "kor": 392,
+    "vie": 385,
+    "tur": 382,
+    "fin": 377,
+    "ind": 376,
+    "pol": 376,
+    "ukr": 358,
+    "ara": 348,
+    "jpn": 342,
+    "ita": 332,
+    "mar": 312,
+    "dan": 307
+  },
+  "human_share": 0.178,
+  "trailing_silence_p90_s (before the fix)": {
+    "done": 0.93,
+    "still": 0.9
+  },
+  "clips_shorter_than_4s": {
+    "done": 0.142,
+    "still": 0.14
+  }
+}

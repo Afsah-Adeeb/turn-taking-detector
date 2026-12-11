@@ -1,0 +1,33 @@
+{
+  "files": 10573,
+  "speakers": 79,
+  "windows": {
+    "train": {
+      "done": 4581,
+      "still": 8339
+    },
+    "val": {
+      "done": 928,
+      "still": 1477
+    },
+    "test": {
+      "done": 1528,
+      "still": 2679
+    }
+  },
+  "speakers_per_split": {
+    "train": 55,
+    "val": 11,
+    "test": 13
+  },
+  "ends_dropped_no_trailing_silence": 1498,
+  "pauses_per_sentence_mean": 1.54,
+  "pause_ms_quantiles": {
+    "0.1": 230,
+    "0.25": 310,
+    "0.5": 430,
+    "0.75": 570,
+    "0.9": 730
+  },
+  "spearman_pauses_vs_commas": 0.712
+}

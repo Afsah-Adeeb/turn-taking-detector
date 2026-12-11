@@ -1,0 +1,2701 @@
+{
+  "cnn": {
+    "n": 3153,
+    "accuracy": 0.7586,
+    "precision": 0.7339,
+    "recall": 0.8175,
+    "f1": 0.7734,
+    "roc_auc": 0.832,
+    "confusion_[[tn,fp],[fn,tp]]": [
+      [
+        1093,
+        471
+      ],
+      [
+        290,
+        1299
+      ]
+    ]
+  },
+  "logistic_regression_baseline": {
+    "n": 3153,
+    "accuracy": 0.6838,
+    "precision": 0.6743,
+    "recall": 0.7206,
+    "f1": 0.6967,
+    "roc_auc": 0.7408,
+    "confusion_[[tn,fp],[fn,tp]]": [
+      [
+        1011,
+        553
+      ],
+      [
+        444,
+        1145
+      ]
+    ]
+  },
+  "smartturn_same_cut": {
+    "n": 3153,
+    "accuracy": 0.9001,
+    "precision": 0.9016,
+    "recall": 0.8999,
+    "f1": 0.9008,
+    "roc_auc": 0.9666,
+    "confusion_[[tn,fp],[fn,tp]]": [
+      [
+        1408,
+        156
+      ],
+      [
+        159,
+        1430
+      ]
+    ]
+  },
+  "cnn_by_group": {
+    "eng": {
+      "n": 789,
+      "accuracy": 0.7034,
+      "precision": 0.6954,
+      "recall": 0.7062,
+      "f1": 0.7008,
+      "roc_auc": 0.7899,
+      "confusion_[[tn,fp],[fn,tp]]": [
+        [
+          281,
+          120
+        ],
+        [
+          114,
+          274
+        ]
+      ]
+    },
+    "hin": {
+      "n": 132,
+      "accuracy": 0.7424,
+      "precision": 0.7241,
+      "recall": 0.863,
+      "f1": 0.7875,
+      "roc_auc": 0.7715,
+      "confusion_[[tn,fp],[fn,tp]]": [
+        [
+          35,
+          24
+        ],
+        [
+          10,
+          63
+        ]
+      ]
+    },
+    "ben": {
+      "n": 108,
+      "accuracy": 0.7037,
+      "precision": 0.6571,
+      "recall": 0.8519,
+      "f1": 0.7419,
+      "roc_auc": 0.7277,
+      "confusion_[[tn,fp],[fn,tp]]": [
+        [
+          30,
+          24
+        ],
+        [
+          8,
+          46
+        ]
+      ]
+    },
+    "mar": {
+      "n": 76,
+      "accuracy": 0.6974,
+      "precision": 0.6538,
+      "recall": 0.8718,
+      "f1": 0.7473,
+      "roc_auc": 0.7318,
+      "confusion_[[tn,fp],[fn,tp]]": [
+        [
+          19,
+          18
+        ],
+        [
+          5,
+          34
+        ]
+      ]
+    },
+    "human voices": {
+      "n": 578,
+      "accuracy": 0.673,
+      "precision": 0.6814,
+      "recall": 0.6791,
+      "f1": 0.6802,
+      "roc_auc": 0.7582,
+      "confusion_[[tn,fp],[fn,tp]]": [
+        [
+          188,
+          94
+        ],
+        [
+          95,
+          201
+        ]
+      ]
+    },
+    "TTS voices": {
+      "n": 2575,
+      "accuracy": 0.7779,
+      "precision": 0.7444,
+      "recall": 0.8492,
+      "f1": 0.7934,
+      "roc_auc": 0.8445,
+      "confusion_[[tn,fp],[fn,tp]]": [
+        [
+          905,
+          377
+        ],
+        [
+          195,
+          1098
+        ]
+      ]
+    }
+  },
+  "live_bot": {
+    "check_ms": 200,
+    "n_pauses": 12495,
+    "headline": {
+      "cut in <= 5%": {
+        "timer_ms": 850,
+        "ours_plus_timer_ms": 850,
+        "ours_plus_timer_human_only_ms": 820,
+        "smartturn_plus_timer_ms": 443,
+        "smartturn_plus_timer_human_only_ms": 361
+      },
+      "cut in <= 10%": {
+        "timer_ms": 750,
+        "ours_plus_timer_ms": 661,
+        "ours_plus_timer_human_only_ms": 670,
+        "smartturn_plus_timer_ms": 311,
+        "smartturn_plus_timer_human_only_ms": 284
+      },
+      "cut in <= 20%": {
+        "timer_ms": 650,
+        "ours_plus_timer_ms": 448,
+        "ours_plus_timer_human_only_ms": 518,
+        "smartturn_plus_timer_ms": 224,
+        "smartturn_plus_timer_human_only_ms": 226
+      }
+    },
+    "timer": [
+      {
+        "wait_ms": 200,
+        "cut_in_pct": 98.64,
+        "delay_ms": 200
+      },
+      {
+        "wait_ms": 250,
+        "cut_in_pct": 85.38,
+        "delay_ms": 250
+      },
+      {
+        "wait_ms": 300,
+        "cut_in_pct": 76.61,
+        "delay_ms": 300
+      },
+      {
+        "wait_ms": 350,
+        "cut_in_pct": 66.79,
+        "delay_ms": 350
+      },
+      {
+        "wait_ms": 400,
+        "cut_in_pct": 56.12,
+        "delay_ms": 400
+      },
+      {
+        "wait_ms": 450,
+        "cut_in_pct": 45.25,
+        "delay_ms": 450
+      },
+      {
+        "wait_ms": 500,
+        "cut_in_pct": 34.48,
+        "delay_ms": 500
+      },
+      {
+        "wait_ms": 550,
+        "cut_in_pct": 27.15,
+        "delay_ms": 550
+      },
+      {
+        "wait_ms": 600,
+        "cut_in_pct": 20.63,
+        "delay_ms": 600
+      },
+      {
+        "wait_ms": 650,
+        "cut_in_pct": 15.33,
+        "delay_ms": 650
+      },
+      {
+        "wait_ms": 700,
+        "cut_in_pct": 11.64,
+        "delay_ms": 700
+      },
+      {
+        "wait_ms": 750,
+        "cut_in_pct": 8.36,
+        "delay_ms": 750
+      },
+      {
+        "wait_ms": 800,
+        "cut_in_pct": 6.34,
+        "delay_ms": 800
+      },
+      {
+        "wait_ms": 850,
+        "cut_in_pct": 4.87,
+        "delay_ms": 850
+      },
+      {
+        "wait_ms": 900,
+        "cut_in_pct": 3.71,
+        "delay_ms": 900
+      },
+      {
+        "wait_ms": 950,
+        "cut_in_pct": 2.7,
+        "delay_ms": 950
+      },
+      {
+        "wait_ms": 1000,
+        "cut_in_pct": 1.98,
+        "delay_ms": 1000
+      },
+      {
+        "wait_ms": 1050,
+        "cut_in_pct": 1.53,
+        "delay_ms": 1050
+      },
+      {
+        "wait_ms": 1100,
+        "cut_in_pct": 1.22,
+        "delay_ms": 1100
+      },
+      {
+        "wait_ms": 1150,
+        "cut_in_pct": 0.92,
+        "delay_ms": 1150
+      },
+      {
+        "wait_ms": 1200,
+        "cut_in_pct": 0.66,
+        "delay_ms": 1200
+      },
+      {
+        "wait_ms": 1250,
+        "cut_in_pct": 0.5,
+        "delay_ms": 1250
+      },
+      {
+        "wait_ms": 1300,
+        "cut_in_pct": 0.39,
+        "delay_ms": 1300
+      },
+      {
+        "wait_ms": 1350,
+        "cut_in_pct": 0.3,
+        "delay_ms": 1350
+      },
+      {
+        "wait_ms": 1400,
+        "cut_in_pct": 0.24,
+        "delay_ms": 1400
+      },
+      {
+        "wait_ms": 1450,
+        "cut_in_pct": 0.19,
+        "delay_ms": 1450
+      },
+      {
+        "wait_ms": 1500,
+        "cut_in_pct": 0.14,
+        "delay_ms": 1500
+      },
+      {
+        "wait_ms": 1550,
+        "cut_in_pct": 0.14,
+        "delay_ms": 1550
+      },
+      {
+        "wait_ms": 1600,
+        "cut_in_pct": 0.11,
+        "delay_ms": 1600
+      },
+      {
+        "wait_ms": 1650,
+        "cut_in_pct": 0.08,
+        "delay_ms": 1650
+      },
+      {
+        "wait_ms": 1700,
+        "cut_in_pct": 0.06,
+        "delay_ms": 1700
+      },
+      {
+        "wait_ms": 1750,
+        "cut_in_pct": 0.04,
+        "delay_ms": 1750
+      },
+      {
+        "wait_ms": 1800,
+        "cut_in_pct": 0.02,
+        "delay_ms": 1800
+      },
+      {
+        "wait_ms": 1850,
+        "cut_in_pct": 0.02,
+        "delay_ms": 1850
+      },
+      {
+        "wait_ms": 1900,
+        "cut_in_pct": 0.01,
+        "delay_ms": 1900
+      },
+      {
+        "wait_ms": 1950,
+        "cut_in_pct": 0.01,
+        "delay_ms": 1950
+      },
+      {
+        "wait_ms": 2000,
+        "cut_in_pct": 0.01,
+        "delay_ms": 2000
+      }
+    ],
+    "ours_plus_timer": [
+      {
+        "cut_in_pct": 0.01,
+        "delay_ms": 1900,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1900,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.02,
+        "delay_ms": 1800,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1800,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.04,
+        "delay_ms": 1750,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1750,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.06,
+        "delay_ms": 1700,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1700,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.08,
+        "delay_ms": 1650,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1650,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.11,
+        "delay_ms": 1600,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1600,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.14,
+        "delay_ms": 1550,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1550,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.14,
+        "delay_ms": 1500,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1500,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.19,
+        "delay_ms": 1450,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1450,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.24,
+        "delay_ms": 1400,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1400,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.3,
+        "delay_ms": 1350,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1350,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.39,
+        "delay_ms": 1300,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1300,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.5,
+        "delay_ms": 1250,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1250,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.66,
+        "delay_ms": 1200,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.85,
+        "delay_ms": 1184,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 1.6
+      },
+      {
+        "cut_in_pct": 0.92,
+        "delay_ms": 1150,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 1.11,
+        "delay_ms": 1134,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 1.6
+      },
+      {
+        "cut_in_pct": 1.22,
+        "delay_ms": 1100,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 1.41,
+        "delay_ms": 1085,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 1.6
+      },
+      {
+        "cut_in_pct": 1.53,
+        "delay_ms": 1050,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 1.72,
+        "delay_ms": 1036,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 1.6
+      },
+      {
+        "cut_in_pct": 1.98,
+        "delay_ms": 1000,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 2.17,
+        "delay_ms": 987,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 1.6
+      },
+      {
+        "cut_in_pct": 2.7,
+        "delay_ms": 950,
+        "threshold": 1.01,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 2.88,
+        "delay_ms": 938,
+        "threshold": 0.975,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 1.6
+      },
+      {
+        "cut_in_pct": 3.63,
+        "delay_ms": 912,
+        "threshold": 0.95,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 5.1
+      },
+      {
+        "cut_in_pct": 3.71,
+        "delay_ms": 900,
+        "threshold": 1.01,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 3.89,
+        "delay_ms": 889,
+        "threshold": 0.975,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 1.6
+      },
+      {
+        "cut_in_pct": 4.38,
+        "delay_ms": 869,
+        "threshold": 0.925,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 10.8
+      },
+      {
+        "cut_in_pct": 4.63,
+        "delay_ms": 864,
+        "threshold": 0.95,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 5.1
+      },
+      {
+        "cut_in_pct": 4.68,
+        "delay_ms": 861,
+        "threshold": 0.9,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 17.4
+      },
+      {
+        "cut_in_pct": 4.87,
+        "delay_ms": 850,
+        "threshold": 1.01,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 5.06,
+        "delay_ms": 839,
+        "threshold": 0.975,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 1.6
+      },
+      {
+        "cut_in_pct": 5.37,
+        "delay_ms": 824,
+        "threshold": 0.925,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 10.8
+      },
+      {
+        "cut_in_pct": 5.37,
+        "delay_ms": 820,
+        "threshold": 0.9,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 17.4
+      },
+      {
+        "cut_in_pct": 5.79,
+        "delay_ms": 817,
+        "threshold": 0.95,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 5.1
+      },
+      {
+        "cut_in_pct": 5.81,
+        "delay_ms": 814,
+        "threshold": 0.875,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 23.2
+      },
+      {
+        "cut_in_pct": 6.34,
+        "delay_ms": 800,
+        "threshold": 1.01,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 6.35,
+        "delay_ms": 778,
+        "threshold": 0.9,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 17.4
+      },
+      {
+        "cut_in_pct": 6.49,
+        "delay_ms": 776,
+        "threshold": 0.875,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 23.2
+      },
+      {
+        "cut_in_pct": 6.81,
+        "delay_ms": 771,
+        "threshold": 0.85,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 28.6
+      },
+      {
+        "cut_in_pct": 7.24,
+        "delay_ms": 769,
+        "threshold": 0.95,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 5.1
+      },
+      {
+        "cut_in_pct": 7.46,
+        "delay_ms": 737,
+        "threshold": 0.875,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 23.2
+      },
+      {
+        "cut_in_pct": 7.49,
+        "delay_ms": 735,
+        "threshold": 0.85,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 28.6
+      },
+      {
+        "cut_in_pct": 7.96,
+        "delay_ms": 735,
+        "threshold": 0.925,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 10.8
+      },
+      {
+        "cut_in_pct": 8.44,
+        "delay_ms": 727,
+        "threshold": 0.825,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 34.2
+      },
+      {
+        "cut_in_pct": 8.45,
+        "delay_ms": 700,
+        "threshold": 0.85,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 28.6
+      },
+      {
+        "cut_in_pct": 8.58,
+        "delay_ms": 699,
+        "threshold": 0.875,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 23.2
+      },
+      {
+        "cut_in_pct": 8.91,
+        "delay_ms": 696,
+        "threshold": 0.9,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 17.4
+      },
+      {
+        "cut_in_pct": 9.11,
+        "delay_ms": 694,
+        "threshold": 0.825,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 34.2
+      },
+      {
+        "cut_in_pct": 9.56,
+        "delay_ms": 664,
+        "threshold": 0.85,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 28.6
+      },
+      {
+        "cut_in_pct": 9.99,
+        "delay_ms": 661,
+        "threshold": 0.875,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 23.2
+      },
+      {
+        "cut_in_pct": 10.22,
+        "delay_ms": 654,
+        "threshold": 0.8,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 39.5
+      },
+      {
+        "cut_in_pct": 10.76,
+        "delay_ms": 646,
+        "threshold": 0.775,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 44.3
+      },
+      {
+        "cut_in_pct": 10.95,
+        "delay_ms": 628,
+        "threshold": 0.85,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 28.6
+      },
+      {
+        "cut_in_pct": 11.14,
+        "delay_ms": 628,
+        "threshold": 0.825,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 34.2
+      },
+      {
+        "cut_in_pct": 11.16,
+        "delay_ms": 624,
+        "threshold": 0.8,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 39.5
+      },
+      {
+        "cut_in_pct": 11.41,
+        "delay_ms": 618,
+        "threshold": 0.775,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 44.3
+      },
+      {
+        "cut_in_pct": 12.07,
+        "delay_ms": 608,
+        "threshold": 0.75,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 49.0
+      },
+      {
+        "cut_in_pct": 12.23,
+        "delay_ms": 594,
+        "threshold": 0.8,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 39.5
+      },
+      {
+        "cut_in_pct": 12.33,
+        "delay_ms": 590,
+        "threshold": 0.775,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 44.3
+      },
+      {
+        "cut_in_pct": 12.71,
+        "delay_ms": 583,
+        "threshold": 0.75,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 49.0
+      },
+      {
+        "cut_in_pct": 13.39,
+        "delay_ms": 562,
+        "threshold": 0.775,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 44.3
+      },
+      {
+        "cut_in_pct": 13.62,
+        "delay_ms": 557,
+        "threshold": 0.75,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 49.0
+      },
+      {
+        "cut_in_pct": 14.67,
+        "delay_ms": 532,
+        "threshold": 0.75,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 49.0
+      },
+      {
+        "cut_in_pct": 15.65,
+        "delay_ms": 530,
+        "threshold": 0.7,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 58.7
+      },
+      {
+        "cut_in_pct": 15.71,
+        "delay_ms": 522,
+        "threshold": 0.725,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 53.9
+      },
+      {
+        "cut_in_pct": 15.98,
+        "delay_ms": 506,
+        "threshold": 0.75,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 49.0
+      },
+      {
+        "cut_in_pct": 16.73,
+        "delay_ms": 499,
+        "threshold": 0.725,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 53.9
+      },
+      {
+        "cut_in_pct": 17.13,
+        "delay_ms": 489,
+        "threshold": 0.7,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 58.7
+      },
+      {
+        "cut_in_pct": 17.79,
+        "delay_ms": 481,
+        "threshold": 0.75,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 49.0
+      },
+      {
+        "cut_in_pct": 18.02,
+        "delay_ms": 476,
+        "threshold": 0.725,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 53.9
+      },
+      {
+        "cut_in_pct": 18.13,
+        "delay_ms": 468,
+        "threshold": 0.7,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 58.7
+      },
+      {
+        "cut_in_pct": 18.67,
+        "delay_ms": 468,
+        "threshold": 0.675,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 61.7
+      },
+      {
+        "cut_in_pct": 19.39,
+        "delay_ms": 448,
+        "threshold": 0.7,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 58.7
+      },
+      {
+        "cut_in_pct": 20.64,
+        "delay_ms": 446,
+        "threshold": 0.65,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 64.8
+      },
+      {
+        "cut_in_pct": 20.89,
+        "delay_ms": 430,
+        "threshold": 0.675,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 61.7
+      },
+      {
+        "cut_in_pct": 21.13,
+        "delay_ms": 427,
+        "threshold": 0.7,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 58.7
+      },
+      {
+        "cut_in_pct": 22.48,
+        "delay_ms": 422,
+        "threshold": 0.625,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 68.2
+      },
+      {
+        "cut_in_pct": 22.59,
+        "delay_ms": 410,
+        "threshold": 0.675,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 61.7
+      },
+      {
+        "cut_in_pct": 23.1,
+        "delay_ms": 409,
+        "threshold": 0.6,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 72.2
+      },
+      {
+        "cut_in_pct": 23.42,
+        "delay_ms": 407,
+        "threshold": 0.625,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 68.2
+      },
+      {
+        "cut_in_pct": 23.9,
+        "delay_ms": 395,
+        "threshold": 0.6,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 72.2
+      },
+      {
+        "cut_in_pct": 24.47,
+        "delay_ms": 393,
+        "threshold": 0.65,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 64.8
+      },
+      {
+        "cut_in_pct": 24.6,
+        "delay_ms": 391,
+        "threshold": 0.625,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 68.2
+      },
+      {
+        "cut_in_pct": 24.82,
+        "delay_ms": 381,
+        "threshold": 0.6,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 72.2
+      },
+      {
+        "cut_in_pct": 25.62,
+        "delay_ms": 376,
+        "threshold": 0.575,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 74.9
+      },
+      {
+        "cut_in_pct": 25.98,
+        "delay_ms": 367,
+        "threshold": 0.6,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 72.2
+      },
+      {
+        "cut_in_pct": 26.53,
+        "delay_ms": 363,
+        "threshold": 0.575,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 74.9
+      },
+      {
+        "cut_in_pct": 27.57,
+        "delay_ms": 353,
+        "threshold": 0.6,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 72.2
+      },
+      {
+        "cut_in_pct": 27.66,
+        "delay_ms": 351,
+        "threshold": 0.575,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 74.9
+      },
+      {
+        "cut_in_pct": 29.14,
+        "delay_ms": 347,
+        "threshold": 0.55,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 77.3
+      },
+      {
+        "cut_in_pct": 29.22,
+        "delay_ms": 338,
+        "threshold": 0.575,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 74.9
+      },
+      {
+        "cut_in_pct": 30.23,
+        "delay_ms": 336,
+        "threshold": 0.55,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 77.3
+      },
+      {
+        "cut_in_pct": 30.97,
+        "delay_ms": 332,
+        "threshold": 0.525,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 79.7
+      },
+      {
+        "cut_in_pct": 31.74,
+        "delay_ms": 325,
+        "threshold": 0.55,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 77.3
+      },
+      {
+        "cut_in_pct": 32.03,
+        "delay_ms": 322,
+        "threshold": 0.525,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 79.7
+      },
+      {
+        "cut_in_pct": 33.49,
+        "delay_ms": 312,
+        "threshold": 0.525,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 79.7
+      },
+      {
+        "cut_in_pct": 34.54,
+        "delay_ms": 310,
+        "threshold": 0.5,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 81.7
+      },
+      {
+        "cut_in_pct": 35.71,
+        "delay_ms": 306,
+        "threshold": 0.475,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 83.6
+      },
+      {
+        "cut_in_pct": 35.87,
+        "delay_ms": 302,
+        "threshold": 0.525,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 79.7
+      },
+      {
+        "cut_in_pct": 35.95,
+        "delay_ms": 300,
+        "threshold": 0.5,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 81.7
+      },
+      {
+        "cut_in_pct": 36.7,
+        "delay_ms": 298,
+        "threshold": 0.475,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 83.6
+      },
+      {
+        "cut_in_pct": 38.02,
+        "delay_ms": 291,
+        "threshold": 0.45,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 86.0
+      },
+      {
+        "cut_in_pct": 38.06,
+        "delay_ms": 290,
+        "threshold": 0.475,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 83.6
+      },
+      {
+        "cut_in_pct": 38.98,
+        "delay_ms": 284,
+        "threshold": 0.45,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 86.0
+      },
+      {
+        "cut_in_pct": 40.28,
+        "delay_ms": 282,
+        "threshold": 0.475,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 83.6
+      },
+      {
+        "cut_in_pct": 40.29,
+        "delay_ms": 277,
+        "threshold": 0.45,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 86.0
+      },
+      {
+        "cut_in_pct": 41.37,
+        "delay_ms": 273,
+        "threshold": 0.425,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 87.9
+      },
+      {
+        "cut_in_pct": 42.28,
+        "delay_ms": 269,
+        "threshold": 0.4,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 89.4
+      },
+      {
+        "cut_in_pct": 42.63,
+        "delay_ms": 267,
+        "threshold": 0.425,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 87.9
+      },
+      {
+        "cut_in_pct": 43.17,
+        "delay_ms": 263,
+        "threshold": 0.4,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 89.4
+      },
+      {
+        "cut_in_pct": 44.17,
+        "delay_ms": 260,
+        "threshold": 0.375,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 90.8
+      },
+      {
+        "cut_in_pct": 44.39,
+        "delay_ms": 258,
+        "threshold": 0.4,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 89.4
+      },
+      {
+        "cut_in_pct": 45.02,
+        "delay_ms": 255,
+        "threshold": 0.375,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 90.8
+      },
+      {
+        "cut_in_pct": 46.21,
+        "delay_ms": 251,
+        "threshold": 0.375,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 90.8
+      },
+      {
+        "cut_in_pct": 47.42,
+        "delay_ms": 248,
+        "threshold": 0.35,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 92.1
+      },
+      {
+        "cut_in_pct": 48.13,
+        "delay_ms": 246,
+        "threshold": 0.375,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 90.8
+      },
+      {
+        "cut_in_pct": 48.55,
+        "delay_ms": 244,
+        "threshold": 0.35,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 92.1
+      },
+      {
+        "cut_in_pct": 50.0,
+        "delay_ms": 241,
+        "threshold": 0.325,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 93.2
+      },
+      {
+        "cut_in_pct": 50.39,
+        "delay_ms": 240,
+        "threshold": 0.35,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 92.1
+      },
+      {
+        "cut_in_pct": 51.07,
+        "delay_ms": 237,
+        "threshold": 0.325,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 93.2
+      },
+      {
+        "cut_in_pct": 51.83,
+        "delay_ms": 237,
+        "threshold": 0.3,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 52.47,
+        "delay_ms": 236,
+        "threshold": 0.35,
+        "fallback_wait_ms": 650,
+        "ends_answered_at_200ms_pct": 92.1
+      },
+      {
+        "cut_in_pct": 52.57,
+        "delay_ms": 234,
+        "threshold": 0.3,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 52.82,
+        "delay_ms": 234,
+        "threshold": 0.325,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 93.2
+      },
+      {
+        "cut_in_pct": 53.59,
+        "delay_ms": 231,
+        "threshold": 0.3,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 54.79,
+        "delay_ms": 231,
+        "threshold": 0.325,
+        "fallback_wait_ms": 650,
+        "ends_answered_at_200ms_pct": 93.2
+      },
+      {
+        "cut_in_pct": 55.25,
+        "delay_ms": 229,
+        "threshold": 0.3,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 55.94,
+        "delay_ms": 228,
+        "threshold": 0.275,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 94.8
+      },
+      {
+        "cut_in_pct": 57.12,
+        "delay_ms": 226,
+        "threshold": 0.3,
+        "fallback_wait_ms": 650,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 58.57,
+        "delay_ms": 225,
+        "threshold": 0.25,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 95.5
+      },
+      {
+        "cut_in_pct": 59.29,
+        "delay_ms": 223,
+        "threshold": 0.275,
+        "fallback_wait_ms": 650,
+        "ends_answered_at_200ms_pct": 94.8
+      },
+      {
+        "cut_in_pct": 59.81,
+        "delay_ms": 223,
+        "threshold": 0.3,
+        "fallback_wait_ms": 600,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 60.06,
+        "delay_ms": 223,
+        "threshold": 0.25,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 95.5
+      },
+      {
+        "cut_in_pct": 60.68,
+        "delay_ms": 222,
+        "threshold": 0.225,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 96.0
+      },
+      {
+        "cut_in_pct": 61.72,
+        "delay_ms": 220,
+        "threshold": 0.25,
+        "fallback_wait_ms": 650,
+        "ends_answered_at_200ms_pct": 95.5
+      },
+      {
+        "cut_in_pct": 62.09,
+        "delay_ms": 220,
+        "threshold": 0.225,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 96.0
+      },
+      {
+        "cut_in_pct": 63.67,
+        "delay_ms": 218,
+        "threshold": 0.225,
+        "fallback_wait_ms": 650,
+        "ends_answered_at_200ms_pct": 96.0
+      },
+      {
+        "cut_in_pct": 65.2,
+        "delay_ms": 218,
+        "threshold": 0.2,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 96.5
+      },
+      {
+        "cut_in_pct": 65.95,
+        "delay_ms": 216,
+        "threshold": 0.225,
+        "fallback_wait_ms": 600,
+        "ends_answered_at_200ms_pct": 96.0
+      },
+      {
+        "cut_in_pct": 67.8,
+        "delay_ms": 215,
+        "threshold": 0.175,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 96.9
+      },
+      {
+        "cut_in_pct": 68.74,
+        "delay_ms": 214,
+        "threshold": 0.2,
+        "fallback_wait_ms": 600,
+        "ends_answered_at_200ms_pct": 96.5
+      },
+      {
+        "cut_in_pct": 68.74,
+        "delay_ms": 214,
+        "threshold": 0.225,
+        "fallback_wait_ms": 550,
+        "ends_answered_at_200ms_pct": 96.0
+      },
+      {
+        "cut_in_pct": 70.38,
+        "delay_ms": 214,
+        "threshold": 0.25,
+        "fallback_wait_ms": 500,
+        "ends_answered_at_200ms_pct": 95.5
+      },
+      {
+        "cut_in_pct": 70.73,
+        "delay_ms": 213,
+        "threshold": 0.15,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 97.4
+      },
+      {
+        "cut_in_pct": 71.07,
+        "delay_ms": 212,
+        "threshold": 0.175,
+        "fallback_wait_ms": 600,
+        "ends_answered_at_200ms_pct": 96.9
+      },
+      {
+        "cut_in_pct": 71.78,
+        "delay_ms": 211,
+        "threshold": 0.125,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 98.2
+      },
+      {
+        "cut_in_pct": 72.21,
+        "delay_ms": 211,
+        "threshold": 0.125,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 98.2
+      },
+      {
+        "cut_in_pct": 72.81,
+        "delay_ms": 210,
+        "threshold": 0.125,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 98.2
+      },
+      {
+        "cut_in_pct": 73.78,
+        "delay_ms": 209,
+        "threshold": 0.125,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 98.2
+      },
+      {
+        "cut_in_pct": 74.88,
+        "delay_ms": 208,
+        "threshold": 0.125,
+        "fallback_wait_ms": 650,
+        "ends_answered_at_200ms_pct": 98.2
+      },
+      {
+        "cut_in_pct": 75.67,
+        "delay_ms": 207,
+        "threshold": 0.1,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 98.9
+      },
+      {
+        "cut_in_pct": 76.05,
+        "delay_ms": 207,
+        "threshold": 0.1,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 98.9
+      },
+      {
+        "cut_in_pct": 76.56,
+        "delay_ms": 206,
+        "threshold": 0.1,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 98.9
+      },
+      {
+        "cut_in_pct": 77.4,
+        "delay_ms": 206,
+        "threshold": 0.1,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 98.9
+      },
+      {
+        "cut_in_pct": 78.34,
+        "delay_ms": 205,
+        "threshold": 0.1,
+        "fallback_wait_ms": 650,
+        "ends_answered_at_200ms_pct": 98.9
+      },
+      {
+        "cut_in_pct": 79.7,
+        "delay_ms": 205,
+        "threshold": 0.1,
+        "fallback_wait_ms": 600,
+        "ends_answered_at_200ms_pct": 98.9
+      },
+      {
+        "cut_in_pct": 80.9,
+        "delay_ms": 204,
+        "threshold": 0.075,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 99.2
+      },
+      {
+        "cut_in_pct": 81.37,
+        "delay_ms": 204,
+        "threshold": 0.1,
+        "fallback_wait_ms": 550,
+        "ends_answered_at_200ms_pct": 98.9
+      },
+      {
+        "cut_in_pct": 82.35,
+        "delay_ms": 204,
+        "threshold": 0.075,
+        "fallback_wait_ms": 650,
+        "ends_answered_at_200ms_pct": 99.2
+      },
+      {
+        "cut_in_pct": 83.24,
+        "delay_ms": 203,
+        "threshold": 0.1,
+        "fallback_wait_ms": 500,
+        "ends_answered_at_200ms_pct": 98.9
+      },
+      {
+        "cut_in_pct": 83.46,
+        "delay_ms": 203,
+        "threshold": 0.075,
+        "fallback_wait_ms": 600,
+        "ends_answered_at_200ms_pct": 99.2
+      },
+      {
+        "cut_in_pct": 84.81,
+        "delay_ms": 203,
+        "threshold": 0.075,
+        "fallback_wait_ms": 550,
+        "ends_answered_at_200ms_pct": 99.2
+      },
+      {
+        "cut_in_pct": 86.0,
+        "delay_ms": 203,
+        "threshold": 0.1,
+        "fallback_wait_ms": 450,
+        "ends_answered_at_200ms_pct": 98.9
+      },
+      {
+        "cut_in_pct": 86.34,
+        "delay_ms": 202,
+        "threshold": 0.075,
+        "fallback_wait_ms": 500,
+        "ends_answered_at_200ms_pct": 99.2
+      },
+      {
+        "cut_in_pct": 87.82,
+        "delay_ms": 202,
+        "threshold": 0.05,
+        "fallback_wait_ms": 600,
+        "ends_answered_at_200ms_pct": 99.4
+      },
+      {
+        "cut_in_pct": 88.59,
+        "delay_ms": 202,
+        "threshold": 0.075,
+        "fallback_wait_ms": 450,
+        "ends_answered_at_200ms_pct": 99.2
+      },
+      {
+        "cut_in_pct": 88.82,
+        "delay_ms": 202,
+        "threshold": 0.05,
+        "fallback_wait_ms": 550,
+        "ends_answered_at_200ms_pct": 99.4
+      },
+      {
+        "cut_in_pct": 89.95,
+        "delay_ms": 202,
+        "threshold": 0.05,
+        "fallback_wait_ms": 500,
+        "ends_answered_at_200ms_pct": 99.4
+      },
+      {
+        "cut_in_pct": 90.85,
+        "delay_ms": 202,
+        "threshold": 0.075,
+        "fallback_wait_ms": 400,
+        "ends_answered_at_200ms_pct": 99.2
+      },
+      {
+        "cut_in_pct": 91.6,
+        "delay_ms": 201,
+        "threshold": 0.05,
+        "fallback_wait_ms": 450,
+        "ends_answered_at_200ms_pct": 99.4
+      },
+      {
+        "cut_in_pct": 93.08,
+        "delay_ms": 201,
+        "threshold": 0.075,
+        "fallback_wait_ms": 350,
+        "ends_answered_at_200ms_pct": 99.2
+      },
+      {
+        "cut_in_pct": 93.27,
+        "delay_ms": 201,
+        "threshold": 0.05,
+        "fallback_wait_ms": 400,
+        "ends_answered_at_200ms_pct": 99.4
+      },
+      {
+        "cut_in_pct": 94.9,
+        "delay_ms": 201,
+        "threshold": 0.05,
+        "fallback_wait_ms": 350,
+        "ends_answered_at_200ms_pct": 99.4
+      },
+      {
+        "cut_in_pct": 95.13,
+        "delay_ms": 201,
+        "threshold": 0.075,
+        "fallback_wait_ms": 300,
+        "ends_answered_at_200ms_pct": 99.2
+      },
+      {
+        "cut_in_pct": 96.26,
+        "delay_ms": 201,
+        "threshold": 0.1,
+        "fallback_wait_ms": 250,
+        "ends_answered_at_200ms_pct": 98.9
+      },
+      {
+        "cut_in_pct": 96.95,
+        "delay_ms": 200,
+        "threshold": 0.075,
+        "fallback_wait_ms": 250,
+        "ends_answered_at_200ms_pct": 99.2
+      },
+      {
+        "cut_in_pct": 97.76,
+        "delay_ms": 200,
+        "threshold": 0.05,
+        "fallback_wait_ms": 250,
+        "ends_answered_at_200ms_pct": 99.4
+      },
+      {
+        "cut_in_pct": 98.64,
+        "delay_ms": 200,
+        "threshold": 1.01,
+        "fallback_wait_ms": 200,
+        "ends_answered_at_200ms_pct": 0.0
+      }
+    ],
+    "smartturn_plus_timer": [
+      {
+        "cut_in_pct": 0.01,
+        "delay_ms": 1900,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1900,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.02,
+        "delay_ms": 1800,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1800,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.04,
+        "delay_ms": 1750,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1750,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.06,
+        "delay_ms": 1700,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1700,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.08,
+        "delay_ms": 1650,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1650,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.11,
+        "delay_ms": 1600,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1600,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.14,
+        "delay_ms": 1550,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1550,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.14,
+        "delay_ms": 1500,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1500,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.19,
+        "delay_ms": 1450,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1450,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.24,
+        "delay_ms": 1400,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1400,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.3,
+        "delay_ms": 1350,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1350,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.39,
+        "delay_ms": 1300,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1300,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.5,
+        "delay_ms": 1250,
+        "threshold": 1.01,
+        "fallback_wait_ms": 1250,
+        "ends_answered_at_200ms_pct": 0.0
+      },
+      {
+        "cut_in_pct": 0.65,
+        "delay_ms": 1133,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1900,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 0.66,
+        "delay_ms": 1078,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1800,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 0.68,
+        "delay_ms": 1051,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1750,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 0.7,
+        "delay_ms": 1023,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1700,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 0.72,
+        "delay_ms": 996,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1650,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 0.75,
+        "delay_ms": 968,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1600,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 0.77,
+        "delay_ms": 941,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1550,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 0.78,
+        "delay_ms": 913,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1500,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 0.83,
+        "delay_ms": 886,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1450,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 0.88,
+        "delay_ms": 859,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1400,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 0.93,
+        "delay_ms": 831,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1350,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 1.03,
+        "delay_ms": 804,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1300,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 1.13,
+        "delay_ms": 776,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1250,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 1.3,
+        "delay_ms": 749,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 1.55,
+        "delay_ms": 721,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 1.84,
+        "delay_ms": 719,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1600,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 1.85,
+        "delay_ms": 694,
+        "threshold": 0.975,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 45.1
+      },
+      {
+        "cut_in_pct": 1.87,
+        "delay_ms": 682,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1500,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 1.92,
+        "delay_ms": 663,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1450,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 1.96,
+        "delay_ms": 645,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1400,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 2.02,
+        "delay_ms": 626,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1350,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 2.11,
+        "delay_ms": 608,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1300,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 2.21,
+        "delay_ms": 589,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1250,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 2.38,
+        "delay_ms": 571,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 2.63,
+        "delay_ms": 552,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 2.92,
+        "delay_ms": 534,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 3.23,
+        "delay_ms": 515,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 3.46,
+        "delay_ms": 507,
+        "threshold": 0.925,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 69.3
+      },
+      {
+        "cut_in_pct": 3.68,
+        "delay_ms": 497,
+        "threshold": 0.95,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 62.9
+      },
+      {
+        "cut_in_pct": 3.71,
+        "delay_ms": 492,
+        "threshold": 0.925,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 69.3
+      },
+      {
+        "cut_in_pct": 4.0,
+        "delay_ms": 476,
+        "threshold": 0.925,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 69.3
+      },
+      {
+        "cut_in_pct": 4.22,
+        "delay_ms": 470,
+        "threshold": 0.9,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 73.0
+      },
+      {
+        "cut_in_pct": 4.3,
+        "delay_ms": 461,
+        "threshold": 0.925,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 69.3
+      },
+      {
+        "cut_in_pct": 4.47,
+        "delay_ms": 456,
+        "threshold": 0.9,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 73.0
+      },
+      {
+        "cut_in_pct": 4.74,
+        "delay_ms": 446,
+        "threshold": 0.925,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 69.3
+      },
+      {
+        "cut_in_pct": 4.75,
+        "delay_ms": 443,
+        "threshold": 0.9,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 73.0
+      },
+      {
+        "cut_in_pct": 5.05,
+        "delay_ms": 429,
+        "threshold": 0.9,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 73.0
+      },
+      {
+        "cut_in_pct": 5.35,
+        "delay_ms": 428,
+        "threshold": 0.875,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 76.0
+      },
+      {
+        "cut_in_pct": 5.46,
+        "delay_ms": 427,
+        "threshold": 0.825,
+        "fallback_wait_ms": 1350,
+        "ends_answered_at_200ms_pct": 80.3
+      },
+      {
+        "cut_in_pct": 5.49,
+        "delay_ms": 416,
+        "threshold": 0.9,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 73.0
+      },
+      {
+        "cut_in_pct": 5.64,
+        "delay_ms": 416,
+        "threshold": 0.875,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 76.0
+      },
+      {
+        "cut_in_pct": 5.65,
+        "delay_ms": 407,
+        "threshold": 0.825,
+        "fallback_wait_ms": 1250,
+        "ends_answered_at_200ms_pct": 80.3
+      },
+      {
+        "cut_in_pct": 5.81,
+        "delay_ms": 397,
+        "threshold": 0.825,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 80.3
+      },
+      {
+        "cut_in_pct": 6.05,
+        "delay_ms": 387,
+        "threshold": 0.825,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 80.3
+      },
+      {
+        "cut_in_pct": 6.25,
+        "delay_ms": 381,
+        "threshold": 0.8,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 81.9
+      },
+      {
+        "cut_in_pct": 6.33,
+        "delay_ms": 377,
+        "threshold": 0.825,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 80.3
+      },
+      {
+        "cut_in_pct": 6.5,
+        "delay_ms": 372,
+        "threshold": 0.8,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 81.9
+      },
+      {
+        "cut_in_pct": 6.63,
+        "delay_ms": 367,
+        "threshold": 0.825,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 80.3
+      },
+      {
+        "cut_in_pct": 6.77,
+        "delay_ms": 363,
+        "threshold": 0.8,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 81.9
+      },
+      {
+        "cut_in_pct": 7.06,
+        "delay_ms": 358,
+        "threshold": 0.825,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 80.3
+      },
+      {
+        "cut_in_pct": 7.07,
+        "delay_ms": 354,
+        "threshold": 0.8,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 81.9
+      },
+      {
+        "cut_in_pct": 7.5,
+        "delay_ms": 344,
+        "threshold": 0.8,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 81.9
+      },
+      {
+        "cut_in_pct": 8.0,
+        "delay_ms": 337,
+        "threshold": 0.775,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 82.9
+      },
+      {
+        "cut_in_pct": 8.17,
+        "delay_ms": 335,
+        "threshold": 0.8,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 81.9
+      },
+      {
+        "cut_in_pct": 8.67,
+        "delay_ms": 328,
+        "threshold": 0.775,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 82.9
+      },
+      {
+        "cut_in_pct": 9.12,
+        "delay_ms": 326,
+        "threshold": 0.8,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 81.9
+      },
+      {
+        "cut_in_pct": 9.25,
+        "delay_ms": 325,
+        "threshold": 0.725,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 84.3
+      },
+      {
+        "cut_in_pct": 9.3,
+        "delay_ms": 325,
+        "threshold": 0.625,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 87.5
+      },
+      {
+        "cut_in_pct": 9.54,
+        "delay_ms": 319,
+        "threshold": 0.625,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 87.5
+      },
+      {
+        "cut_in_pct": 9.79,
+        "delay_ms": 315,
+        "threshold": 0.6,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 87.9
+      },
+      {
+        "cut_in_pct": 9.81,
+        "delay_ms": 313,
+        "threshold": 0.625,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 87.5
+      },
+      {
+        "cut_in_pct": 9.91,
+        "delay_ms": 311,
+        "threshold": 0.525,
+        "fallback_wait_ms": 1250,
+        "ends_answered_at_200ms_pct": 89.4
+      },
+      {
+        "cut_in_pct": 10.06,
+        "delay_ms": 309,
+        "threshold": 0.6,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 87.9
+      },
+      {
+        "cut_in_pct": 10.06,
+        "delay_ms": 306,
+        "threshold": 0.525,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 89.4
+      },
+      {
+        "cut_in_pct": 10.3,
+        "delay_ms": 300,
+        "threshold": 0.525,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 89.4
+      },
+      {
+        "cut_in_pct": 10.51,
+        "delay_ms": 300,
+        "threshold": 0.625,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 87.5
+      },
+      {
+        "cut_in_pct": 10.56,
+        "delay_ms": 295,
+        "threshold": 0.525,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 89.4
+      },
+      {
+        "cut_in_pct": 10.8,
+        "delay_ms": 295,
+        "threshold": 0.5,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 90.0
+      },
+      {
+        "cut_in_pct": 10.85,
+        "delay_ms": 290,
+        "threshold": 0.525,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 89.4
+      },
+      {
+        "cut_in_pct": 11.2,
+        "delay_ms": 288,
+        "threshold": 0.475,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 90.2
+      },
+      {
+        "cut_in_pct": 11.26,
+        "delay_ms": 285,
+        "threshold": 0.525,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 89.4
+      },
+      {
+        "cut_in_pct": 11.48,
+        "delay_ms": 283,
+        "threshold": 0.475,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 90.2
+      },
+      {
+        "cut_in_pct": 11.76,
+        "delay_ms": 280,
+        "threshold": 0.5,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 90.0
+      },
+      {
+        "cut_in_pct": 11.89,
+        "delay_ms": 278,
+        "threshold": 0.475,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 90.2
+      },
+      {
+        "cut_in_pct": 12.2,
+        "delay_ms": 276,
+        "threshold": 0.45,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 90.5
+      },
+      {
+        "cut_in_pct": 12.2,
+        "delay_ms": 275,
+        "threshold": 0.325,
+        "fallback_wait_ms": 1250,
+        "ends_answered_at_200ms_pct": 92.8
+      },
+      {
+        "cut_in_pct": 12.33,
+        "delay_ms": 275,
+        "threshold": 0.425,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 90.7
+      },
+      {
+        "cut_in_pct": 12.35,
+        "delay_ms": 272,
+        "threshold": 0.325,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 92.8
+      },
+      {
+        "cut_in_pct": 12.58,
+        "delay_ms": 268,
+        "threshold": 0.325,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 92.8
+      },
+      {
+        "cut_in_pct": 12.84,
+        "delay_ms": 265,
+        "threshold": 0.325,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 92.8
+      },
+      {
+        "cut_in_pct": 13.11,
+        "delay_ms": 261,
+        "threshold": 0.325,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 92.8
+      },
+      {
+        "cut_in_pct": 13.52,
+        "delay_ms": 257,
+        "threshold": 0.325,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 92.8
+      },
+      {
+        "cut_in_pct": 14.02,
+        "delay_ms": 254,
+        "threshold": 0.3,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 93.2
+      },
+      {
+        "cut_in_pct": 14.14,
+        "delay_ms": 254,
+        "threshold": 0.325,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 92.8
+      },
+      {
+        "cut_in_pct": 14.29,
+        "delay_ms": 254,
+        "threshold": 0.225,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 14.44,
+        "delay_ms": 253,
+        "threshold": 0.25,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 93.8
+      },
+      {
+        "cut_in_pct": 14.46,
+        "delay_ms": 252,
+        "threshold": 0.275,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 93.5
+      },
+      {
+        "cut_in_pct": 14.54,
+        "delay_ms": 251,
+        "threshold": 0.225,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 14.81,
+        "delay_ms": 248,
+        "threshold": 0.225,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 15.21,
+        "delay_ms": 245,
+        "threshold": 0.225,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 15.71,
+        "delay_ms": 243,
+        "threshold": 0.2,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 94.6
+      },
+      {
+        "cut_in_pct": 15.82,
+        "delay_ms": 242,
+        "threshold": 0.225,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 16.2,
+        "delay_ms": 242,
+        "threshold": 0.175,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 95.0
+      },
+      {
+        "cut_in_pct": 16.32,
+        "delay_ms": 241,
+        "threshold": 0.2,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 94.6
+      },
+      {
+        "cut_in_pct": 16.59,
+        "delay_ms": 240,
+        "threshold": 0.175,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 95.0
+      },
+      {
+        "cut_in_pct": 16.7,
+        "delay_ms": 240,
+        "threshold": 0.225,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 94.3
+      },
+      {
+        "cut_in_pct": 17.19,
+        "delay_ms": 238,
+        "threshold": 0.2,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 94.6
+      },
+      {
+        "cut_in_pct": 17.19,
+        "delay_ms": 237,
+        "threshold": 0.175,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 95.0
+      },
+      {
+        "cut_in_pct": 17.45,
+        "delay_ms": 237,
+        "threshold": 0.125,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 95.9
+      },
+      {
+        "cut_in_pct": 17.71,
+        "delay_ms": 235,
+        "threshold": 0.125,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 95.9
+      },
+      {
+        "cut_in_pct": 17.88,
+        "delay_ms": 235,
+        "threshold": 0.1,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 96.5
+      },
+      {
+        "cut_in_pct": 18.09,
+        "delay_ms": 233,
+        "threshold": 0.1,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 96.5
+      },
+      {
+        "cut_in_pct": 18.09,
+        "delay_ms": 233,
+        "threshold": 0.125,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 95.9
+      },
+      {
+        "cut_in_pct": 18.33,
+        "delay_ms": 231,
+        "threshold": 0.1,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 96.5
+      },
+      {
+        "cut_in_pct": 18.59,
+        "delay_ms": 229,
+        "threshold": 0.1,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 96.5
+      },
+      {
+        "cut_in_pct": 18.97,
+        "delay_ms": 228,
+        "threshold": 0.1,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 96.5
+      },
+      {
+        "cut_in_pct": 19.4,
+        "delay_ms": 227,
+        "threshold": 0.075,
+        "fallback_wait_ms": 1200,
+        "ends_answered_at_200ms_pct": 97.3
+      },
+      {
+        "cut_in_pct": 19.56,
+        "delay_ms": 226,
+        "threshold": 0.1,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 96.5
+      },
+      {
+        "cut_in_pct": 19.61,
+        "delay_ms": 226,
+        "threshold": 0.075,
+        "fallback_wait_ms": 1150,
+        "ends_answered_at_200ms_pct": 97.3
+      },
+      {
+        "cut_in_pct": 19.85,
+        "delay_ms": 224,
+        "threshold": 0.075,
+        "fallback_wait_ms": 1100,
+        "ends_answered_at_200ms_pct": 97.3
+      },
+      {
+        "cut_in_pct": 20.1,
+        "delay_ms": 223,
+        "threshold": 0.075,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 97.3
+      },
+      {
+        "cut_in_pct": 20.47,
+        "delay_ms": 222,
+        "threshold": 0.075,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 97.3
+      },
+      {
+        "cut_in_pct": 21.05,
+        "delay_ms": 220,
+        "threshold": 0.075,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 97.3
+      },
+      {
+        "cut_in_pct": 21.87,
+        "delay_ms": 219,
+        "threshold": 0.075,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 97.3
+      },
+      {
+        "cut_in_pct": 22.62,
+        "delay_ms": 218,
+        "threshold": 0.05,
+        "fallback_wait_ms": 1050,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 22.82,
+        "delay_ms": 218,
+        "threshold": 0.075,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 97.3
+      },
+      {
+        "cut_in_pct": 22.98,
+        "delay_ms": 217,
+        "threshold": 0.05,
+        "fallback_wait_ms": 1000,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 23.54,
+        "delay_ms": 216,
+        "threshold": 0.05,
+        "fallback_wait_ms": 950,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 24.33,
+        "delay_ms": 215,
+        "threshold": 0.05,
+        "fallback_wait_ms": 900,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 25.25,
+        "delay_ms": 214,
+        "threshold": 0.05,
+        "fallback_wait_ms": 850,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 26.4,
+        "delay_ms": 213,
+        "threshold": 0.05,
+        "fallback_wait_ms": 800,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 27.99,
+        "delay_ms": 212,
+        "threshold": 0.05,
+        "fallback_wait_ms": 750,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 30.56,
+        "delay_ms": 211,
+        "threshold": 0.05,
+        "fallback_wait_ms": 700,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 33.46,
+        "delay_ms": 210,
+        "threshold": 0.05,
+        "fallback_wait_ms": 650,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 37.63,
+        "delay_ms": 209,
+        "threshold": 0.05,
+        "fallback_wait_ms": 600,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 42.75,
+        "delay_ms": 207,
+        "threshold": 0.05,
+        "fallback_wait_ms": 550,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 48.51,
+        "delay_ms": 206,
+        "threshold": 0.05,
+        "fallback_wait_ms": 500,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 56.98,
+        "delay_ms": 205,
+        "threshold": 0.05,
+        "fallback_wait_ms": 450,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 65.52,
+        "delay_ms": 204,
+        "threshold": 0.05,
+        "fallback_wait_ms": 400,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 73.06,
+        "delay_ms": 204,
+        "threshold": 0.075,
+        "fallback_wait_ms": 350,
+        "ends_answered_at_200ms_pct": 97.3
+      },
+      {
+        "cut_in_pct": 73.91,
+        "delay_ms": 203,
+        "threshold": 0.05,
+        "fallback_wait_ms": 350,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 81.03,
+        "delay_ms": 203,
+        "threshold": 0.075,
+        "fallback_wait_ms": 300,
+        "ends_answered_at_200ms_pct": 97.3
+      },
+      {
+        "cut_in_pct": 81.62,
+        "delay_ms": 202,
+        "threshold": 0.05,
+        "fallback_wait_ms": 300,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 87.78,
+        "delay_ms": 202,
+        "threshold": 0.125,
+        "fallback_wait_ms": 250,
+        "ends_answered_at_200ms_pct": 95.9
+      },
+      {
+        "cut_in_pct": 87.91,
+        "delay_ms": 202,
+        "threshold": 0.1,
+        "fallback_wait_ms": 250,
+        "ends_answered_at_200ms_pct": 96.5
+      },
+      {
+        "cut_in_pct": 88.14,
+        "delay_ms": 201,
+        "threshold": 0.075,
+        "fallback_wait_ms": 250,
+        "ends_answered_at_200ms_pct": 97.3
+      },
+      {
+        "cut_in_pct": 88.51,
+        "delay_ms": 201,
+        "threshold": 0.05,
+        "fallback_wait_ms": 250,
+        "ends_answered_at_200ms_pct": 97.9
+      },
+      {
+        "cut_in_pct": 98.64,
+        "delay_ms": 200,
+        "threshold": 1.01,
+        "fallback_wait_ms": 200,
+        "ends_answered_at_200ms_pct": 0.0
+      }
+    ]
+  }
+}

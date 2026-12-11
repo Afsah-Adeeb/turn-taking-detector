@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+torch
+onnx
+onnxruntime
+pyarrow
+soundfile
+transformers
